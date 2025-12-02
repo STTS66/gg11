@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>78team projects</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="script.js"></script>
+</head>
+<body>
+
+    <div id="auth-screen" class="auth-container">
+        <h1 class="logo">78team projects</h1>
+        <div class="form-box">
+            <h2>Вход / Регистрация</h2>
+            <input type="text" id="login-email" placeholder="Логин (или Email)">
+            <input type="password" id="login-pass" placeholder="Пароль">
+            <button id="login-btn">Войти</button>
+            <button id="register-btn" class="secondary-btn">Регистрация (для новых)</button>
+            <p id="auth-error" class="error-msg"></p>
+        </div>
+    </div>
+
+    <div id="app-screen" class="app-container hidden">
+        
+        <aside class="sidebar">
+            <h2 class="logo-small">78team</h2>
+            <nav>
+                <ul>
+                    <li class="active">Projects</li>
+                </ul>
+            </nav>
+            
+            <div id="admin-controls" class="hidden">
+                <button id="open-create-modal" class="new-btn">+ New Project</button>
+            </div>
+
+            <button id="logout-btn" class="logout-btn">Выйти</button>
+        </aside>
+
+        <main class="content">
+            <header>
+                <h1>Projects</h1>
+                <span id="user-display">User</span>
+            </header>
+            
+            <div id="projects-list" class="projects-grid">
+                <p class="loading">Загрузка проектов...</p>
+            </div>
+        </main>
+    </div>
+
+    <div id="create-modal" class="modal hidden">
+        <div class="modal-content">
+            <h3>Добавить новый проект</h3>
+            <textarea id="new-project-text" rows="5" placeholder="Введите текст или код проекта..."></textarea>
+            <div class="modal-actions">
+                <button id="publish-btn">Опубликовать</button>
+                <button id="close-modal-btn" class="secondary-btn">Отмена</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
